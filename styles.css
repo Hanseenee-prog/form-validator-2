@@ -1,0 +1,103 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(to right, #054aac 50%, #0a6cf1);
+    font-family:'Segoe UI', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: #fff;
+}
+
+.container {
+    max-width: 400px;
+    border-radius: 10px;
+    background-color: rgb(11, 11, 11);
+    box-shadow: 0 5px 10px rgb(21, 21, 21);
+}
+
+form {
+    padding: 30px 40px;
+}
+
+form h2 {
+    text-align: center;
+    margin: 0 auto;
+    width: 80%;
+    padding-bottom: 30px;
+}
+
+.form-control {
+    position: relative;
+    padding: 10px;
+}
+
+.form-control label {
+    font-size: 1.1rem;
+    display: block;
+    padding: 10px 0;
+}
+
+.form-control input {
+    width: 100%;
+    max-height: 30px;
+    border-radius: 2px;
+    border: none;
+    padding: 10px;
+    font-size: 1rem;
+    border: 1px solid #f0f0f0;
+} 
+
+.form-control input:focus {
+    border-color: #9ac4ff;
+    outline: none;
+}
+
+.form-control input[type='checkbox'] {
+    width: unset !important;
+}
+
+.form-control small {
+    color: #e74c3c;
+    position: relative;
+    display: none;
+    padding: 2px;
+    font-size: 14px;
+    bottom: 0;
+    left: 0;
+}
+
+form .btn {
+    display: block;
+    margin: 10px auto;
+    cursor: pointer;
+    border: none;
+    width: 60%;
+    padding: 8px;
+    font-size: 1.05rem;
+    border-radius: 5px;
+    color: #fff;
+    box-shadow: 0 2px 2px #0b59c7;
+    background: linear-gradient(#054aac 10%, #0a6cf1, #054aac);
+}
+
+form .btn:hover {
+    background: linear-gradient(#054aac, #0a6cf1 10%, #054aac);
+}
+
+.form-control.error small {
+    display: block;
+}
+
+.form-control.error input {
+    border: 2px solid #e74c3c;
+}
+
+.form-control.success input {
+    border: 2px solid #2ecc71;
+}
